@@ -2,6 +2,10 @@
 
 Use an Android tablet as a wireless drawing tablet for a Windows computer. Pen input, including pressure, is sent over the local Wi-Fi network; on Windows it is injected as a synthetic pen. The tablet also has left- and right-click buttons.
 
+## Disclaimer of AI use
+This project is entierly made with agentic AI (except this sentence). The purpose of this project is for me (the author) to experiment and learn how to work with agentic AI. Version 1 was done using GitHub Copilot. The prompts used can be found in [prompts.md](prompts.md)
+
+
 ## Requirements
 
 - Windows 10 version 1809 or newer, with Windows PowerShell 5.1.
