@@ -1,0 +1,13 @@
+{
+  "name": "ritusplattus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Use an Android tablet as a wireless Windows drawing tablet.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

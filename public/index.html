@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="theme-color" content="#111827">
+    <title>Ritusplattus</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <main>
+      <header class="toolbar">
+        <div class="brand">
+          <strong>Ritusplattus</strong>
+          <span id="status" role="status">Ange parkopplingskoden</span>
+        </div>
+        <form id="connect-form" class="connect-form">
+          <label class="sr-only" for="pairing-code">Parkopplingskod</label>
+          <input id="pairing-code" name="code" type="password" inputmode="text" autocapitalize="characters" autocomplete="off" placeholder="Parkopplingskod" required>
+          <button type="submit">Anslut</button>
+        </form>
+        <label class="mapping-control" for="mapping-mode">
+          <span>Läge</span>
+          <select id="mapping-mode" aria-label="Pekarmappning">
+            <option value="absolute">Direkt</option>
+            <option value="relative">Relativ</option>
+          </select>
+        </label>
+        <div class="click-buttons">
+          <button id="left-click" type="button" disabled>Vänsterklick</button>
+          <button id="right-click" type="button" disabled>Högerklick</button>
+        </div>
+      </header>
+      <section id="surface" aria-label="Rityta">
+        <p id="hint">Anslut till datorn och rita sedan med pennan.</p>
+        <span id="pressure" aria-live="polite">Tryck: --</span>
+      </section>
+      <footer>Rita med pennan för tryckkänslighet. Dra med två fingrar för att rulla.</footer>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

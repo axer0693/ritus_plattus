@@ -1,0 +1,176 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #111827;
+  color: #f9fafb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html,
+body,
+main {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.toolbar {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: 8px 12px;
+  background: #111827ee;
+}
+
+.brand {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 90px;
+}
+
+#status,
+footer {
+  color: #b6c2d2;
+  font-size: 12px;
+}
+
+.connect-form,
+.click-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.mapping-control {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #b6c2d2;
+  font-size: 13px;
+}
+
+input,
+button,
+select {
+  min-height: 42px;
+  border: 1px solid #536176;
+  border-radius: 8px;
+  padding: 0 12px;
+  background: #243248;
+  color: #fff;
+  font: inherit;
+}
+
+button:disabled {
+  opacity: 0.45;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+#surface {
+  position: absolute;
+  inset: 64px 0 28px;
+  overflow: hidden;
+  touch-action: none;
+}
+
+#hint {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(90%, 360px);
+  margin: 0;
+  color: #8190a5;
+  text-align: center;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+#pressure {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  padding: 6px 9px;
+  border-radius: 6px;
+  background: #111827cc;
+  color: #d3dce8;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+footer {
+  position: absolute;
+  right: 8px;
+  bottom: 0;
+  left: 8px;
+  height: 28px;
+  padding-top: 6px;
+  text-align: center;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 720px) {
+  .toolbar {
+    flex-wrap: wrap;
+    gap: 6px;
+    min-height: 112px;
+    padding: 6px;
+  }
+
+  .brand {
+    flex-basis: calc(40% - 6px);
+  }
+
+  .connect-form {
+    flex: 1;
+  }
+
+  .connect-form input {
+    width: 0;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .mapping-control {
+    flex: 0 0 auto;
+  }
+
+  .click-buttons {
+    flex: 1;
+  }
+
+  #surface {
+    top: 112px;
+  }
+}
