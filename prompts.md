@@ -3,6 +3,8 @@
 The following prompts were used in chronological order (in Swedish).
 
 -----
+## Version 1
+
 Jag vill göra en app till min android surfplatta som gör det möjligt att använda den som en ritplatta till datorn.
 Krav:
 Trådlös kommunikation mellan enheter
@@ -10,7 +12,6 @@ Stöd för vänster/högerklick
 
 ---------
 -----
-## Version 1
  Helt okej utkast. Buggar:
 
  1. Stylus läget täcker bara en del av datorns bildskärm. Det går bara att rita inom ett visst begränsat läge i det övre vänstra hörnet. 
